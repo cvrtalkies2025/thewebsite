@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+.vercel/
+*.tsbuildinfo
+.env*
+!.env.example
+hero-1440.png
+hero-390.png
+hero-sixcaps-1440.png

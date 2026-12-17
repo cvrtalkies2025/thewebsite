@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" fill="#111111"/>
+  <!-- Projection Screen -->
+  <rect x="260" y="100" width="1080" height="440" fill="#1C1C1C" stroke="#454545" stroke-width="2"/>
+  <rect x="285" y="125" width="1030" height="390" fill="#E8E5DF" opacity="0.12"/>
+  <!-- Projected Cinema Scene Silhouette on Screen -->
+  <path d="M285 450 Q580 340 840 410 T1315 390 L1315 515 L285 515 Z" fill="#101010" opacity="0.7"/>
+  <circle cx="970" cy="260" r="56" fill="#D9D2C7" opacity="0.35"/>
+  <!-- Auditorium Light Spill -->
+  <polygon points="285,515 1315,515 1520,900 80,900" fill="#D9D2C7" opacity="0.04"/>
+  <!-- Terraced Audience Silhouettes -->
+  <g fill="#0A0A0A" stroke="#242424" stroke-width="1">
+    <rect x="140" y="640" width="1320" height="260"/>
+    <circle cx="320" cy="655" r="32"/>
+    <circle cx="445" cy="645" r="34"/>
+    <circle cx="585" cy="660" r="32"/>
+    <circle cx="720" cy="648" r="34"/>
+    <circle cx="860" cy="658" r="32"/>
+    <circle cx="1005" cy="642" r="34"/>
+    <circle cx="1140" cy="655" r="32"/>
+    <circle cx="1275" cy="648" r="34"/>
+  </g>
+  <rect x="256" y="96" width="1088" height="448" stroke="#303030" stroke-width="1"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" fill="#0E0E0E"/>
+  <!-- Venetian Blind Light Bands -->
+  <g fill="#E8E5DF" opacity="0.11">
+    <polygon points="0,120 1100,260 1100,320 0,180"/>
+    <polygon points="0,240 1100,380 1100,440 0,300"/>
+    <polygon points="0,360 1100,500 1100,560 0,420"/>
+    <polygon points="0,480 1100,620 1100,680 0,540"/>
+  </g>
+  <!-- Split-Lit Portrait Silhouette -->
+  <ellipse cx="830" cy="390" rx="138" ry="172" fill="#161616" stroke="#303030" stroke-width="1.5"/>
+  <!-- Lit Key Side (Left Half Only) -->
+  <path d="M830 218 A138 172 0 0 0 830 562 Z" fill="#D9D2C7" opacity="0.72"/>
+  <path d="M560 900 L640 610 C675 568 745 556 830 556 L830 900 Z" fill="#2A2826"/>
+  <path d="M830 556 C915 556 985 568 1020 610 L1100 900 L830 900 Z" fill="#121212"/>
+  <!-- Key Light Angle Indicator -->
+  <line x1="180" y1="390" x2="660" y2="390" stroke="#B52E32" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <circle cx="180" cy="390" r="14" fill="#B52E32"/>
+</svg>

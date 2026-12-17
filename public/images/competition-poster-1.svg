@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <rect width="900" height="1200" fill="#161616"/>
+  <!-- Editorial Light Shaft Poster Composition -->
+  <polygon points="180,0 590,0 820,1200 100,1200" fill="#E8E5DF" opacity="0.1"/>
+  <polygon points="310,0 530,0 710,1200 220,1200" fill="#E8E5DF" opacity="0.14"/>
+  <!-- Architectural Stage Frame -->
+  <rect x="76" y="76" width="748" height="1048" stroke="#303030" stroke-width="1.5"/>
+  <!-- Geometric Cinema Red Accent Block -->
+  <rect x="76" y="180" width="96" height="14" fill="#B52E32"/>
+  <rect x="650" y="920" width="174" height="204" fill="#B52E32" opacity="0.88"/>
+  <!-- Minimalist Filmmaker Silhouette -->
+  <circle cx="450" cy="490" r="48" fill="#101010"/>
+  <path d="M368 980 L392 586 C392 554 508 554 508 586 L532 980 Z" fill="#101010"/>
+  <!-- Camera Body Silhouette Held at Eye Level -->
+  <rect x="448" y="472" width="110" height="62" fill="#1C1C1C" stroke="#D9D2C7" stroke-width="2"/>
+  <rect x="558" y="484" width="38" height="38" fill="#101010" stroke="#D9D2C7" stroke-width="2"/>
+  <line x1="76" y1="980" x2="824" y2="980" stroke="#454545" stroke-width="1.5"/>
+</svg>

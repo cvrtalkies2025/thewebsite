@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" fill="#121212"/>
+  <!-- Corridor Perspective -->
+  <polygon points="0,0 540,190 540,650 0,900" fill="#191919"/>
+  <polygon points="1600,0 1060,190 1060,650 1600,900" fill="#161616"/>
+  <rect x="540" y="190" width="520" height="460" fill="#111111" stroke="#303030" stroke-width="1.5"/>
+  <!-- Overhead Practical Corridor Lights -->
+  <rect x="740" y="70" width="120" height="14" fill="#E8E5DF" opacity="0.8"/>
+  <rect x="760" y="135" width="80" height="10" fill="#E8E5DF" opacity="0.55"/>
+  <!-- Dolly Track Rails -->
+  <line x1="420" y1="900" x2="690" y2="650" stroke="#B52E32" stroke-width="3"/>
+  <line x1="1180" y1="900" x2="910" y2="650" stroke="#B52E32" stroke-width="3"/>
+  <line x1="510" y1="816" x2="1090" y2="816" stroke="#454545" stroke-width="2"/>
+  <line x1="585" y1="746" x2="1015" y2="746" stroke="#454545" stroke-width="2"/>
+  <line x1="645" y1="690" x2="955" y2="690" stroke="#454545" stroke-width="2"/>
+  <!-- Subject in Background -->
+  <circle cx="800" cy="430" r="24" fill="#D9D2C7" opacity="0.8"/>
+  <path d="M764 620 L772 470 C772 458 828 458 828 470 L836 620 Z" fill="#242424"/>
+</svg>

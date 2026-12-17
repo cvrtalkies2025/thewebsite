@@ -1,0 +1,34 @@
+:root {
+  /* Primary Brand Palette */
+  --color-cinema-black: #101010;
+  --color-charcoal: #1C1C1C;
+  --color-warm-ivory: #E8E5DF;
+  --color-muted-grey: #92908D;
+  --color-cinema-red: #B52E32;
+  --color-film-white: #D9D2C7;
+
+  /* Extended UI Palette */
+  --color-surface-elevated: #242424;
+  --color-surface-hover: #2C2C2C;
+  --color-border-subtle: #303030;
+  --color-border-strong: #454545;
+  --color-text-disabled: #666360;
+  --color-red-hover: #98272B;
+  --color-red-soft: #351719;
+  --color-button-text: #FFFFFF;
+
+  /* Layout & Spacing */
+  --container-max-width: 1320px;
+  --margin-desktop: 64px;
+  --margin-tablet: 32px;
+  --margin-mobile: 20px;
+  --section-space-desktop: 120px;
+  --section-space-tablet: 96px;
+  --section-space-mobile: 72px;
+  --subsection-space-desktop: 64px;
+  --subsection-space-tablet: 48px;
+  --subsection-space-mobile: 40px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

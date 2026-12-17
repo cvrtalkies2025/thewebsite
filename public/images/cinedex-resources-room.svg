@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <rect width="900" height="1200" fill="#131313"/>
+  <rect x="48" y="48" width="804" height="1104" stroke="#303030" stroke-width="1"/>
+  <!-- Storyboard Sheet Grid -->
+  <rect x="96" y="110" width="708" height="460" fill="#1C1C1C" stroke="#303030" stroke-width="1"/>
+  <rect x="130" y="148" width="196" height="112" fill="#101010" stroke="#454545" stroke-width="1"/>
+  <rect x="352" y="148" width="196" height="112" fill="#101010" stroke="#454545" stroke-width="1"/>
+  <rect x="574" y="148" width="196" height="112" fill="#101010" stroke="#B52E32" stroke-width="1.5"/>
+  <line x1="130" y1="278" x2="290" y2="278" stroke="#454545" stroke-width="2"/>
+  <line x1="352" y1="278" x2="512" y2="278" stroke="#454545" stroke-width="2"/>
+  <line x1="574" y1="278" x2="734" y2="278" stroke="#92908D" stroke-width="2"/>
+  <!-- Storyboard Sketch Geometry -->
+  <polygon points="150,260 228,184 306,260" fill="#242424"/>
+  <circle cx="450" cy="204" r="32" stroke="#D9D2C7" stroke-width="1.5"/>
+  <rect x="618" y="168" width="108" height="72" stroke="#B52E32" stroke-width="1.5"/>
+  <rect x="130" y="330" width="196" height="112" fill="#101010" stroke="#303030" stroke-width="1"/>
+  <rect x="352" y="330" width="196" height="112" fill="#101010" stroke="#303030" stroke-width="1"/>
+  <rect x="574" y="330" width="196" height="112" fill="#101010" stroke="#303030" stroke-width="1"/>
+  <line x1="130" y1="442" x2="326" y2="330" stroke="#303030" stroke-width="1"/>
+  <line x1="352" y1="386" x2="548" y2="386" stroke="#454545" stroke-width="1"/>
+  <circle cx="672" cy="386" r="24" fill="#242424"/>
+  <!-- Prime Lens Top-Down Rings -->
+  <circle cx="280" cy="840" r="165" fill="#181818" stroke="#454545" stroke-width="1.5"/>
+  <circle cx="280" cy="840" r="128" stroke="#303030" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="280" cy="840" r="88" fill="#101010" stroke="#666360" stroke-width="1.5"/>
+  <circle cx="280" cy="840" r="46" fill="#1C1C1C" stroke="#B52E32" stroke-width="1.5"/>
+  <!-- Reference Folio / Notebook -->
+  <rect x="492" y="640" width="312" height="430" fill="#1C1C1C" stroke="#454545" stroke-width="1"/>
+  <rect x="492" y="640" width="24" height="430" fill="#B52E32"/>
+  <line x1="552" y1="710" x2="764" y2="710" stroke="#D9D2C7" stroke-width="2"/>
+  <line x1="552" y1="744" x2="720" y2="744" stroke="#666360" stroke-width="1.5"/>
+  <line x1="552" y1="804" x2="764" y2="804" stroke="#303030" stroke-width="1"/>
+  <line x1="552" y1="836" x2="764" y2="836" stroke="#303030" stroke-width="1"/>
+  <line x1="552" y1="868" x2="764" y2="868" stroke="#303030" stroke-width="1"/>
+  <line x1="552" y1="900" x2="690" y2="900" stroke="#303030" stroke-width="1"/>
+</svg>

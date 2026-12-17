@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <rect width="900" height="1200" fill="#141414"/>
+  <rect x="48" y="48" width="804" height="1104" stroke="#303030" stroke-width="1"/>
+  <!-- Calibrated Monitor Frame -->
+  <rect x="96" y="130" width="708" height="410" fill="#1C1C1C" stroke="#454545" stroke-width="1.5"/>
+  <rect x="122" y="156" width="656" height="358" fill="#101010"/>
+  <!-- Cinema Waveform & Scopes inside Monitor -->
+  <path d="M122 390 C210 340, 260 230, 350 280 C430 325, 495 190, 585 245 C665 295, 710 215, 778 260 L778 514 L122 514 Z" fill="#242424"/>
+  <path d="M122 415 C220 375, 290 290, 380 335 C470 380, 535 250, 625 305 C695 348, 740 295, 778 320" stroke="#E8E5DF" stroke-width="2" opacity="0.85"/>
+  <path d="M122 435 C200 410, 310 350, 410 382 C510 415, 575 310, 675 352 C730 375, 755 340, 778 355" stroke="#B52E32" stroke-width="2"/>
+  <!-- Vectorscope Circle -->
+  <circle cx="678" cy="240" r="56" stroke="#454545" stroke-width="1"/>
+  <circle cx="678" cy="240" r="32" stroke="#303030" stroke-width="1"/>
+  <line x1="622" y1="240" x2="734" y2="240" stroke="#303030" stroke-width="1"/>
+  <line x1="678" y1="184" x2="678" y2="296" stroke="#303030" stroke-width="1"/>
+  <line x1="678" y1="240" x2="706" y2="210" stroke="#B52E32" stroke-width="2"/>
+  <!-- NLE Multi-Track Timeline -->
+  <rect x="96" y="590" width="708" height="420" fill="#181818" stroke="#303030" stroke-width="1"/>
+  <rect x="120" y="624" width="210" height="44" fill="#2C2C2C"/>
+  <rect x="336" y="624" width="168" height="44" fill="#242424" stroke="#454545" stroke-width="1"/>
+  <rect x="510" y="624" width="268" height="44" fill="#2C2C2C"/>
+  <rect x="190" y="684" width="190" height="36" fill="#351719" stroke="#B52E32" stroke-width="1"/>
+  <rect x="386" y="684" width="240" height="36" fill="#242424"/>
+  <!-- Audio Track Waveforms -->
+  <rect x="120" y="756" width="658" height="58" fill="#141414" stroke="#303030" stroke-width="1"/>
+  <path d="M135 785 L155 770 L175 798 L195 764 L215 802 L235 775 L255 793 L275 768 L295 796 L315 780 L335 790 L355 762 L375 804 L395 772 L415 794 L435 778 L455 792 L475 765 L495 800 L515 774 L535 789 L555 768 L575 799 L595 776 L615 791 L635 766 L655 797 L675 773 L695 790 L715 778 L735 788 L760 785" stroke="#92908D" stroke-width="1.5"/>
+  <rect x="120" y="832" width="658" height="58" fill="#141414" stroke="#303030" stroke-width="1"/>
+  <path d="M135 861 Q230 842 325 861 T515 861 T760 861" stroke="#D9D2C7" stroke-width="1.5" opacity="0.6"/>
+  <!-- Playhead -->
+  <line x1="448" y1="572" x2="448" y2="1028" stroke="#B52E32" stroke-width="2"/>
+  <polygon points="438,572 458,572 448,588" fill="#B52E32"/>
+  <!-- Control Dials -->
+  <circle cx="240" cy="1076" r="34" fill="#1C1C1C" stroke="#454545" stroke-width="1.5"/>
+  <circle cx="450" cy="1076" r="34" fill="#1C1C1C" stroke="#454545" stroke-width="1.5"/>
+  <circle cx="660" cy="1076" r="34" fill="#1C1C1C" stroke="#B52E32" stroke-width="1.5"/>
+</svg>
