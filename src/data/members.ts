@@ -113,19 +113,6 @@ export const MEMBERS_DATA_2026_2027: Member[] = [
     isPlaceholderContent: false,
   },
   {
-    id: "member-slot-09",
-    hierarchyOrder: 9,
-    name: "Sathvik",
-    designation: "EXECUTIVE LEAD",
-    department: "2026–2027 Committee",
-    portrait: {
-      src: "/images/members/sathvik.jpg",
-      alt: "Portrait of Sathvik",
-      focalPoint: "50% 25%",
-    },
-    isPlaceholderContent: false,
-  },
-  {
     id: "member-slot-10",
     hierarchyOrder: 10,
     name: "Muzaffar",

@@ -24,7 +24,7 @@ export function TechnicalLabel({
 
 interface CategoryChipProps {
   children: ReactNode;
-  tone?: "neutral" | "accent" | "subtle";
+  tone?: "neutral" | "accent" | "completed" | "subtle";
   className?: string;
 }
 
@@ -34,7 +34,9 @@ export function CategoryChip({
   className = "",
 }: CategoryChipProps) {
   const toneClasses =
-    tone === "accent"
+    tone === "completed"
+      ? "bg-cinema-red text-white border border-cinema-red"
+      : tone === "accent"
       ? "bg-red-soft text-warm-ivory border border-cinema-red/40"
       : tone === "subtle"
         ? "bg-charcoal/90 text-film-white border border-border-subtle"

@@ -8,10 +8,12 @@ export function Footer() {
   const closingImage = SITE_CONFIG.assets.footerClosingImage;
 
   return (
-    <footer className="border-t border-border-subtle bg-cinema-black pt-16 md:pt-20">
-      {/* Zone B: Cinematic Closing Image (Logo separated cleanly above it) */}
-      <ScrollReveal className="editorial-container">
-        <div className="relative aspect-[16/9] max-h-[440px] w-full overflow-hidden border border-border-subtle bg-charcoal md:aspect-[21/9]">
+    <>
+      <section
+        aria-label={SITE_CONFIG.footerClosingStatement}
+        className="relative h-[100svh] border-y border-border-subtle"
+      >
+        <div className="relative h-full w-full overflow-hidden bg-charcoal">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={closingImage.src}
@@ -32,11 +34,11 @@ export function Footer() {
             </p>
           </div>
         </div>
-      </ScrollReveal>
+      </section>
 
-      {/* Zone C: Three Editorial Columns */}
-      <div className="editorial-container pt-14 pb-12 md:pt-16">
-        <div className="grid grid-cols-1 divide-y divide-border-subtle md:grid-cols-3 md:gap-10 md:divide-y-0">
+      <footer className="border-t border-border-subtle bg-cinema-black">
+        <div className="editorial-container pt-14 pb-12 md:pt-16">
+          <div className="grid grid-cols-1 divide-y divide-border-subtle md:grid-cols-3 md:gap-10 md:divide-y-0">
           {/* Column 1: EXPLORE */}
           <ScrollReveal className="pb-8 md:pb-0">
             <TechnicalLabel className="mb-5 text-film-white">
@@ -155,15 +157,16 @@ export function Footer() {
               </li>
             </ul>
           </ScrollReveal>
+          </div>
+
+          <EditorialDivider className="mt-12 mb-6" />
+
+          <ScrollReveal className="flex flex-col gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-grey md:flex-row md:items-center md:justify-between">
+            <p>{SITE_CONFIG.copyrightLine}</p>
+            <p>{SITE_CONFIG.copyrightSubline}</p>
+          </ScrollReveal>
         </div>
-
-        <EditorialDivider className="mt-12 mb-6" />
-
-        <ScrollReveal className="flex flex-col gap-2 font-mono text-[11px] uppercase tracking-[0.08em] text-muted-grey md:flex-row md:items-center md:justify-between">
-          <p>{SITE_CONFIG.copyrightLine}</p>
-          <p>{SITE_CONFIG.copyrightSubline}</p>
-        </ScrollReveal>
-      </div>
-    </footer>
+      </footer>
+    </>
   );
 }

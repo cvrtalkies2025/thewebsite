@@ -35,13 +35,13 @@ export default function HomePage() {
       {/* 1. HOME HERO */}
       <section id="hero" className="relative scroll-mt-28 flex min-h-[92svh] flex-col justify-end overflow-hidden border-b border-border-subtle bg-cinema-black pt-[88px] lg:min-h-[100svh] lg:pt-[112px]">
         {/* Background Documentary Still */}
-        <div className="absolute inset-0">
+        <div className="absolute inset-0 overflow-hidden">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={heroImage.src}
             alt={heroImage.alt}
             style={{ objectPosition: "68% 50%" }}
-            className="h-full w-full object-cover md:[object-position:62%_50%]"
+            className="hero-image-slide-up h-full w-full object-cover md:[object-position:62%_50%]"
           />
           <div
             aria-hidden="true"
@@ -68,12 +68,13 @@ export default function HomePage() {
               className="uppercase leading-[0.86] tracking-[0.01em] text-warm-ivory"
               style={{ fontFamily: "var(--font-big-shoulders)", fontWeight: 900 }}
             >
-              <span className="masked-text-reveal block text-[84px] sm:text-[108px] md:text-[132px] lg:text-[150px] xl:text-[164px]">
+              <span
+                className="hero-text-reveal hero-text-reveal-1 block text-[84px] sm:text-[108px] md:text-[132px] lg:text-[150px] xl:text-[164px]"
+              >
                 CVR
               </span>
               <span
-                className="masked-text-reveal block text-[96px] sm:text-[122px] md:text-[148px] lg:text-[162px] xl:text-[176px]"
-                style={{ animationDelay: "120ms" }}
+                className="hero-text-reveal hero-text-reveal-2 block text-[96px] sm:text-[122px] md:text-[148px] lg:text-[162px] xl:text-[176px]"
               >
                 TALKIES
               </span>
@@ -81,17 +82,13 @@ export default function HomePage() {
 
             <h1 className="relative mt-3 text-warm-ivory md:mt-5 lg:mt-6 xl:mt-8">
               <span
-                className="masked-text-reveal block pl-1 text-[44px] leading-[0.86] md:pl-2 md:text-[54px] lg:pl-3 lg:text-[58px] xl:text-[62px]"
-                style={{
-                  fontFamily: "var(--font-allura)",
-                  animationDelay: "240ms",
-                }}
+                className="hero-text-reveal hero-text-reveal-3 block pl-1 text-[44px] leading-[0.86] md:pl-2 md:text-[54px] lg:pl-3 lg:text-[58px] xl:text-[62px]"
+                style={{ fontFamily: "var(--font-allura)" }}
               >
                 Where Stories
               </span>
               <span
-                className="masked-text-reveal mt-0 block pl-4 whitespace-nowrap font-display text-[34px] font-bold leading-[0.86] tracking-[-0.035em] text-warm-ivory sm:text-[42px] md:pl-6 md:text-[52px] lg:pl-8 lg:text-[56px] xl:text-[60px]"
-                style={{ animationDelay: "340ms" }}
+                className="hero-text-reveal hero-text-reveal-4 mt-0 block pl-4 whitespace-nowrap font-display text-[34px] font-bold leading-[0.86] tracking-[-0.035em] text-warm-ivory sm:text-[42px] md:pl-6 md:text-[52px] lg:pl-8 lg:text-[56px] xl:text-[60px]"
               >
                 FIND THEIR FRAME.
               </span>
@@ -128,16 +125,6 @@ export default function HomePage() {
                 {SITE_CONFIG.institution}—bringing together student directors,
                 cinematographers, writers, editors, and cinephiles who treat
                 cinema as both an art form and a discipline.
-              </MaskedTextReveal>
-              <MaskedTextReveal
-                as="p"
-                className="type-body-md mt-4 text-muted-grey"
-                style={{ transitionDelay: "160ms" }}
-              >
-                Through curated campus screenings, hands-on production labs,
-                filmmaking challenges, and our CINEDEX learning archive, we
-                create space for students to watch closely, collaborate across
-                crews, and turn ideas into finished films.
               </MaskedTextReveal>
               <EditorialDivider variant="accent" className="mt-8" />
             </div>

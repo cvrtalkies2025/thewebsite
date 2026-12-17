@@ -24,7 +24,15 @@ export function EventCard({ event }: EventCardProps) {
           className="h-full w-full object-cover transition-transform duration-[280ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
         />
         <div className="absolute top-3 right-3 md:top-4 md:right-4">
-          <CategoryChip tone={isAccentStatus ? "accent" : "subtle"}>
+          <CategoryChip
+            tone={
+              event.status === "Completed"
+                ? "completed"
+                : isAccentStatus
+                  ? "accent"
+                  : "subtle"
+            }
+          >
             {event.status}
           </CategoryChip>
         </div>

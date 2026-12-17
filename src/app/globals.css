@@ -256,6 +256,71 @@
   will-change: clip-path, transform;
 }
 
+.hero-image-slide-up {
+  animation: hero-image-slide-up 600ms var(--ease-out-motion) both;
+  will-change: transform;
+}
+
+.navbar-slide-down {
+  animation: navbar-slide-down 600ms var(--ease-out-motion) both;
+  will-change: transform;
+}
+
+@keyframes navbar-slide-down {
+  from {
+    transform: translate3d(0, -100%, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-text-reveal {
+  clip-path: inset(100% 0 0 0);
+  opacity: 0;
+  transform: translateY(32%);
+  animation: hero-text-reveal 850ms var(--ease-out-motion) both;
+  will-change: clip-path, opacity, transform;
+}
+
+.hero-text-reveal-1 {
+  animation-delay: 650ms;
+}
+
+.hero-text-reveal-2 {
+  animation-delay: 770ms;
+}
+
+.hero-text-reveal-3 {
+  animation-delay: 890ms;
+}
+
+.hero-text-reveal-4 {
+  animation-delay: 1010ms;
+}
+
+@keyframes hero-image-slide-up {
+  from {
+    transform: translate3d(0, 100%, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes hero-text-reveal {
+  from {
+    clip-path: inset(100% 0 0 0);
+    opacity: 0;
+    transform: translateY(32%);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .masked-text-reveal-scroll {
   overflow: hidden;
 }
@@ -342,6 +407,7 @@
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }

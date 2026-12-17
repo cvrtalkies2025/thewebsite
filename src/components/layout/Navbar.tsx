@@ -63,15 +63,25 @@ export function Navbar() {
   }, []);
 
   useEffect(() => {
-    const sectionIds = ["hero", "events", "competitions", "cinedex", "members"];
+    const sectionIds = [
+      "hero",
+      "events",
+      "competitions",
+      "cinedex",
+      "members",
+      "join-us",
+    ];
 
     const updateActiveSection = () => {
-      const marker = window.scrollY + 180;
+      const headerBottom =
+        wrapperRef.current?.querySelector("header")?.getBoundingClientRect()
+          .bottom ?? 62;
+      const marker = headerBottom + 48;
       let current = "hero";
 
       for (const id of sectionIds) {
         const section = document.getElementById(id);
-        if (section && section.offsetTop <= marker) {
+        if (section && section.getBoundingClientRect().top <= marker) {
           current = id;
         }
       }
@@ -91,7 +101,7 @@ export function Navbar() {
 
   const isActiveRoute = (href: string) => {
     if (href === "/join-us") {
-      return pathname === "/join-us";
+      return pathname === "/join-us" || (isHome && activeSection === "join-us");
     }
 
     if (href.startsWith("/#")) {
@@ -116,7 +126,12 @@ export function Navbar() {
   const isSolid = scrolled || menuOpen || !isHome;
 
   return (
-    <div ref={wrapperRef} className="fixed inset-x-0 top-0 z-50">
+    <div
+      ref={wrapperRef}
+      className={`fixed inset-x-0 top-0 z-50 ${
+        isHome ? "navbar-slide-down" : ""
+      }`}
+    >
       <header
         className={`h-[48px] w-full transition-colors duration-300 md:h-[62px] ${
           isSolid
@@ -157,7 +172,7 @@ export function Navbar() {
               href="/#join-us"
               className={`group inline-flex h-[40px] shrink-0 items-center justify-center gap-2 rounded-[3px] border px-4 font-sans text-[13px] font-semibold transition-colors duration-200 lg:px-5 lg:text-[14px] ${
                 isActiveRoute("/join-us")
-                  ? "border-cinema-red bg-cinema-red text-white"
+                  ? "border-cinema-red bg-cinema-red text-film-white"
                   : "border-cinema-red bg-transparent text-warm-ivory hover:bg-cinema-red hover:text-white"
               }`}
             >
@@ -258,7 +273,14 @@ export function Navbar() {
               <Link
                 href="/#join-us"
                 onClick={() => setMenuOpen(false)}
-                className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[3px] border border-cinema-red bg-transparent px-5 font-sans text-[15px] font-semibold text-warm-ivory transition-colors duration-200 hover:bg-cinema-red hover:text-white"
+                aria-current={
+                  isActiveRoute("/join-us") ? "location" : undefined
+                }
+                className={`flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[3px] border border-cinema-red px-5 font-sans text-[15px] font-semibold transition-colors duration-200 ${
+                  isActiveRoute("/join-us")
+                    ? "bg-cinema-red text-film-white"
+                    : "bg-transparent text-warm-ivory hover:bg-cinema-red hover:text-white"
+                }`}
               >
                 <span>Join Us</span>
                 <span aria-hidden="true">→</span>
