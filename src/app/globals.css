@@ -257,12 +257,12 @@
 }
 
 .hero-image-slide-up {
-  animation: hero-image-slide-up 900ms var(--ease-out-motion) both;
+  animation: hero-image-slide-up 1200ms var(--ease-out-motion) both;
   will-change: transform;
 }
 
 .navbar-slide-down {
-  animation: navbar-slide-down 900ms var(--ease-out-motion) both;
+  animation: navbar-slide-down 1200ms var(--ease-out-motion) both;
   will-change: transform;
 }
 
@@ -284,19 +284,19 @@
 }
 
 .hero-text-reveal-1 {
-  animation-delay: 950ms;
+  animation-delay: 1250ms;
 }
 
 .hero-text-reveal-2 {
-  animation-delay: 1070ms;
+  animation-delay: 1370ms;
 }
 
 .hero-text-reveal-3 {
-  animation-delay: 1190ms;
+  animation-delay: 1490ms;
 }
 
 .hero-text-reveal-4 {
-  animation-delay: 1310ms;
+  animation-delay: 1610ms;
 }
 
 @keyframes hero-image-slide-up {
