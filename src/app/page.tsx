@@ -122,7 +122,7 @@ export default function HomePage() {
               <MaskedTextReveal
                 as="p"
                 className="type-body-lg mt-5 text-film-white/90"
-                style={{ animationDelay: "80ms" }}
+                style={{ transitionDelay: "80ms" }}
               >
                 {SITE_CONFIG.brandName} is the official film club of{" "}
                 {SITE_CONFIG.institution}—bringing together student directors,
@@ -132,7 +132,7 @@ export default function HomePage() {
               <MaskedTextReveal
                 as="p"
                 className="type-body-md mt-4 text-muted-grey"
-                style={{ animationDelay: "160ms" }}
+                style={{ transitionDelay: "160ms" }}
               >
                 Through curated campus screenings, hands-on production labs,
                 filmmaking challenges, and our CINEDEX learning archive, we

@@ -257,18 +257,25 @@
 }
 
 .masked-text-reveal-scroll {
-  clip-path: inset(0 0 0 0);
-  transform: translateY(0);
-  will-change: clip-path, transform;
+  overflow: hidden;
 }
 
-.masked-text-reveal-scroll.masked-text-reveal-pending {
-  clip-path: inset(100% 0 0 0);
-  transform: translateY(32%);
+.masked-text-reveal-content {
+  display: block;
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
 }
 
-.masked-text-reveal-scroll.is-visible {
-  animation: masked-text-reveal 900ms var(--ease-editorial) forwards;
+.masked-text-reveal-scroll.is-ready:not(.is-visible)
+  .masked-text-reveal-content {
+  opacity: 0;
+  transform: translate3d(0, 105%, 0);
+}
+
+.masked-text-reveal-scroll.is-visible .masked-text-reveal-content {
+  transition:
+    opacity 500ms var(--ease-editorial),
+    transform 850ms var(--ease-editorial);
 }
 
 @keyframes masked-text-reveal {
