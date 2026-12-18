@@ -6,6 +6,7 @@ import {
   Space_Grotesk,
   Space_Mono,
 } from "next/font/google";
+import Script from "next/script";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { SITE_CONFIG } from "@/data/site";
@@ -90,6 +91,15 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-PL5DNVW4"
+          strategy="afterInteractive"
+        />
+        <Script id="google-tag-data-layer" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
       </body>
     </html>
   );
