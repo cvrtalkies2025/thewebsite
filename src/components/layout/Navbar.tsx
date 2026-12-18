@@ -172,7 +172,7 @@ export function Navbar() {
               href={SITE_CONFIG.destinations.joinApplicationUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex h-[40px] shrink-0 items-center justify-center gap-2 rounded-[3px] border border-cinema-red bg-transparent px-4 font-sans text-[13px] font-semibold text-warm-ivory transition-colors duration-200 hover:bg-cinema-red hover:text-white lg:px-5 lg:text-[14px]"
+              className="navbar-join-link group inline-flex h-[40px] shrink-0 items-center justify-center gap-2 rounded-[3px] border border-cinema-red bg-transparent px-4 font-sans text-[13px] font-semibold text-warm-ivory transition-colors duration-200 hover:bg-cinema-red hover:text-white lg:px-5 lg:text-[14px]"
             >
               <span>Join Us</span>
               <span
@@ -273,7 +273,7 @@ export function Navbar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setMenuOpen(false)}
-                className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[3px] border border-cinema-red bg-transparent px-5 font-sans text-[15px] font-semibold text-warm-ivory transition-colors duration-200 hover:bg-cinema-red hover:text-white"
+                className="navbar-join-link flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[3px] border border-cinema-red bg-transparent px-5 font-sans text-[15px] font-semibold text-warm-ivory transition-colors duration-200 hover:bg-cinema-red hover:text-white"
               >
                 <span>Join Us</span>
                 <span aria-hidden="true">→</span>

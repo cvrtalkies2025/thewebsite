@@ -266,6 +266,20 @@
   will-change: transform;
 }
 
+.navbar-join-link {
+  transition:
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease;
+}
+
+.navbar-join-link:hover,
+.navbar-join-link:focus-visible {
+  border-color: var(--color-cinema-red);
+  background-color: var(--color-cinema-red);
+  color: #fff;
+}
+
 @keyframes navbar-slide-down {
   from {
     transform: translate3d(0, -100%, 0);
