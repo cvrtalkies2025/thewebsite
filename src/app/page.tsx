@@ -29,6 +29,7 @@ export default function HomePage() {
 
   const heroImage = SITE_CONFIG.assets.heroImage;
   const aboutImage = SITE_CONFIG.assets.aboutImage;
+  const joinApplicationUrl = SITE_CONFIG.destinations.joinApplicationUrl;
 
   return (
     <div>
@@ -299,16 +300,15 @@ export default function HomePage() {
                 className="flex flex-col items-start gap-4 lg:col-span-4 lg:items-end"
                 delay={100}
               >
-                <button
-                  type="button"
-                  disabled
-                  aria-disabled="true"
-                  title="Membership intake is currently closed"
-                  className="inline-flex cursor-not-allowed items-center justify-center gap-2 border border-cinema-red/50 bg-cinema-red/40 px-6 py-3 font-mono text-[12px] font-medium uppercase tracking-[0.08em] text-warm-ivory/70 opacity-70"
+                <a
+                  href={joinApplicationUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 border border-cinema-red bg-cinema-red px-6 py-3 font-mono text-[12px] font-medium uppercase tracking-[0.08em] text-warm-ivory transition-colors duration-200 hover:border-red-hover hover:bg-red-hover"
                 >
                   <span>Join CVR TALKIES</span>
                   <span aria-hidden="true">→</span>
-                </button>
+                </a>
               </ScrollReveal>
             </div>
           </div>

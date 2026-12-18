@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { BrandMark } from "@/components/ui/BrandMark";
-import { MAIN_NAV_ITEMS } from "@/data/site";
+import { MAIN_NAV_ITEMS, SITE_CONFIG } from "@/data/site";
 
 export function Navbar() {
   const pathname = usePathname();
@@ -168,13 +168,11 @@ export function Navbar() {
               </ul>
             </nav>
 
-            <Link
-              href="/#join-us"
-              className={`group inline-flex h-[40px] shrink-0 items-center justify-center gap-2 rounded-[3px] border px-4 font-sans text-[13px] font-semibold transition-colors duration-200 lg:px-5 lg:text-[14px] ${
-                isActiveRoute("/join-us")
-                  ? "border-cinema-red bg-cinema-red text-film-white"
-                  : "border-cinema-red bg-transparent text-warm-ivory hover:bg-cinema-red hover:text-white"
-              }`}
+            <a
+              href={SITE_CONFIG.destinations.joinApplicationUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex h-[40px] shrink-0 items-center justify-center gap-2 rounded-[3px] border border-cinema-red bg-transparent px-4 font-sans text-[13px] font-semibold text-warm-ivory transition-colors duration-200 hover:bg-cinema-red hover:text-white lg:px-5 lg:text-[14px]"
             >
               <span>Join Us</span>
               <span
@@ -183,7 +181,7 @@ export function Navbar() {
               >
                 →
               </span>
-            </Link>
+            </a>
           </div>
 
           {/* Mobile 44x44 Menu Trigger */}
@@ -270,21 +268,16 @@ export function Navbar() {
             </ul>
 
             <div className="mt-5 pt-2">
-              <Link
-                href="/#join-us"
+              <a
+                href={SITE_CONFIG.destinations.joinApplicationUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setMenuOpen(false)}
-                aria-current={
-                  isActiveRoute("/join-us") ? "location" : undefined
-                }
-                className={`flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[3px] border border-cinema-red px-5 font-sans text-[15px] font-semibold transition-colors duration-200 ${
-                  isActiveRoute("/join-us")
-                    ? "bg-cinema-red text-film-white"
-                    : "bg-transparent text-warm-ivory hover:bg-cinema-red hover:text-white"
-                }`}
+                className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[3px] border border-cinema-red bg-transparent px-5 font-sans text-[15px] font-semibold text-warm-ivory transition-colors duration-200 hover:bg-cinema-red hover:text-white"
               >
                 <span>Join Us</span>
                 <span aria-hidden="true">→</span>
-              </Link>
+              </a>
             </div>
           </nav>
         </div>

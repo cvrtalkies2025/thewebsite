@@ -53,7 +53,8 @@ export const SITE_CONFIG = {
     instagramUrl: "https://www.instagram.com/cvr_talkies/",
     youtubeUrl: null as string | null,
     officialEmail: "cvrtalkies2025@gmail.com",
-    joinApplicationUrl: null as string | null,
+    joinApplicationUrl:
+      "https://docs.google.com/forms/d/e/1FAIpQLScwuosqu5U-jZ0P73_DXkwyPuvJuzCmhHyBj7OFyT7ftgziIQ/viewform",
     joinProcessSummary:
       "Campus induction announcements and membership intake links are published by the 2026–2027 committee at CVR College of Engineering. Configure `joinApplicationUrl` in src/data/site.ts when the intake form is live.",
   },
