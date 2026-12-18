@@ -53,6 +53,9 @@ export const metadata: Metadata = {
   },
   description:
     "CVR TALKIES is the filmmaking and cinema appreciation club of CVR College of Engineering, Telangana, India. The art of seeing. The craft of creating.",
+  verification: {
+    google: "e7eOeZiolJ6ki-8yZu5xHiOqjGqtcjM-pO_oFTiFz5g",
+  },
   icons: {
     icon: SITE_CONFIG.assets.logoSrc,
   },
