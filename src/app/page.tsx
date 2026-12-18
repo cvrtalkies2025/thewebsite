@@ -248,11 +248,11 @@ export default function HomePage() {
             </div>
           </ScrollReveal>
 
-          {/* Academic Year Label Above Grid */}
+          {/* Core Committee Heading Above Grid */}
           <ScrollReveal className="mt-10 flex items-center justify-between border-b border-border-subtle pb-4">
-            <TechnicalLabel className="text-warm-ivory">
-              ACADEMIC YEAR · {SITE_CONFIG.committeeYear}
-            </TechnicalLabel>
+            <h3 className="type-h3 text-left text-warm-ivory">
+              Core Committee
+            </h3>
             <span className="font-mono text-[11px] uppercase tracking-[0.08em] text-muted-grey">
               {committeeMembers.length} MEMBERS
             </span>
